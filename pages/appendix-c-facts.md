@@ -1,0 +1,88 @@
+이 책을 쓴 시점(2026년 12월 2일)의 기준값입니다. 구글은 이 숫자를 자주 바꾸므로, 실제 작업 전에 링크에서 확인하는 편이 좋습니다.
+
+## AI 스튜디오와 Gemini
+
+| 항목 | 값 | 출처 |
+| --- | --- | --- |
+| 안드로이드 앱 생성 | Kotlin + Jetpack Compose | [빌드 모드 안내](https://aistudio.google.com/docs/aistudio-build-mode) |
+| 웹 앱 생성 | React + Node.js 서버 | 위와 같음 |
+| 안드로이드 미리보기 | 브라우저 안의 안드로이드 에뮬레이터, HD 모드 | 위와 같음 |
+| 설치 경로 | 개인 라이브러리(무료, 지역 제한), 내부 테스트(최대 100명) | [안드로이드 앱 만들기](https://aistudio.google.com/learn/build-android-apps) |
+| Firebase 자동 설정 | Google 로그인, Firestore, AI Logic, App Check | 위와 같음 |
+| 무료 등급 | 하루 단위 초기화, 모델별로 한도 분리 | [요청 한도](https://aistudio.google.com/docs/rate-limits) |
+| 모델 기본값 | Gemini 4 Hydrogen | [최신 모델](https://aistudio.google.com/docs/latest-model) |
+
+## Gemini 모델과 가격
+
+| 모델 | 모델 ID | 입력(100만 토큰) | 출력(100만 토큰) | 무료 등급 |
+| --- | --- | --- | --- | --- |
+| Gemini 4 Carbon | gemini-4-carbon | 4.00달러 | 20.00달러 | 없음 |
+| Gemini 4 Neon | gemini-4-neon | 3.00달러 | 15.00달러 | 없음 |
+| Gemini 4 Hydrogen | gemini-4-hydrogen | 1.50달러 | 7.50달러 | 있음 |
+| Gemini 4 Argon | gemini-4-argon | 4.00달러 | 20.00달러 | 없음 |
+| Gemini 3.8 Flash | gemini-3.8-flash | 이전 세대 | 이전 세대 | 있음 |
+| Gemini 3.5 Flash-Lite | gemini-3.5-flash-lite | 0.30달러 | 2.50달러 | 있음 |
+
+2026년 12월 1일부터 Gemini 2.5 Pro와 2.5 Flash는 은퇴했고, 기존 요청은 각각 3.8 Flash와 3.5 Flash-Lite로 자동 연결됩니다. 오래된 코드나 자료의 모델 이름을 그대로 쓰면 이 자동 연결을 만나게 됩니다.
+
+## Firebase 무료 한도
+
+| 항목 | 무료 한도 |
+| --- | --- |
+| Firestore 저장 | 1GiB |
+| Firestore 읽기 | 하루 5만 건 |
+| Firestore 쓰기 | 하루 2만 건 |
+| Firestore 삭제 | 하루 2만 건 |
+| 네트워크 전송 | 월 10GiB |
+| AI Logic | 서비스 자체는 무료, Gemini 사용량은 별도 |
+
+무료 한도는 프로젝트 단위이고, 무료 데이터베이스는 프로젝트당 하나입니다.
+
+## 플레이 콘솔
+
+| 항목 | 값 |
+| --- | --- |
+| 등록비 | 25달러, 1회 |
+| 개인 계정 비공개 테스트 | 12명, 14일 연속 옵트인 |
+| 프로덕션 신청 심사 | 보통 7일 이내 |
+| 내부 테스트 인원 | 최대 100명 |
+| 새 앱 대상 API | 안드로이드 16(API 36), 2026년 8월 31일부터 |
+| 기존 앱 유지 조건 | 안드로이드 15(API 35) 이상 |
+| 앱 번들 기본 모듈 | 500MB |
+| 전체 모듈·설치형 에셋팩 합계 | 4GB |
+| 대용량 안내 기준 | 200MB 초과 시 모바일 데이터 사용자에게 안내 |
+
+## 계정 유형
+
+| 구분 | 개인 | 조직 | 제한 배포 |
+| --- | --- | --- | --- |
+| 등록비 | 25달러 | 25달러 | 무료 |
+| D-U-N-S | 불필요 | 필요 | 불필요 |
+| 비공개 테스트 | 필요 | 불필요 | 해당 없음 |
+| 배포 범위 | 전체 | 전체 | 소수 기기 |
+
+## 안드로이드 개발자 인증
+
+| 항목 | 값 |
+| --- | --- |
+| 시행 지역(2026년 9월 30일) | 브라질, 인도네시아, 싱가포르, 태국 |
+| 대상 | 인증된 안드로이드 기기에서 참여 스토어를 통한 설치 |
+| ADB 설치 | 영향 없음 |
+| 전 세계 확대 | 2027년 예정 |
+| 플레이 배포 시 | 자동 등록 |
+
+## 함께 보면 좋은 문서
+
+- AI 스튜디오 빌드 모드: [aistudio.google.com/docs/aistudio-build-mode](https://aistudio.google.com/docs/aistudio-build-mode)
+- 안드로이드 앱 만들기 안내: [aistudio.google.com/learn/build-android-apps](https://aistudio.google.com/learn/build-android-apps)
+- Gemini 모델 목록: [ai.google.dev/gemini-api/docs/models](https://ai.google.dev/gemini-api/docs/models)
+- 요금: [aistudio.google.com/docs/pricing](https://aistudio.google.com/docs/pricing)
+- Firebase 요금제: [firebase.google.com/pricing](https://firebase.google.com/pricing)
+- 개인 계정 테스트 요건: [지원 문서](https://support.google.com/googleplay/android-developer/answer/14151465)
+- 대상 API 요건: [지원 문서](https://support.google.com/googleplay/android-developer/answer/11926878)
+- 개발자 계정 정보: [지원 문서](https://support.google.com/googleplay/android-developer/answer/13628312)
+- 안드로이드 개발자 인증: [안내](https://developer.android.com/developer-verification/guides)
+
+## 확인 날짜
+
+2026년 12월 2일 기준으로 확인했습니다. 숫자와 화면은 이후 바뀔 수 있습니다.
