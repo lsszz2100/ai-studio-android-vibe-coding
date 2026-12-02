@@ -1,6 +1,6 @@
 # 목차
 
-- [들어가며](pages/00-chapter.md)
+- [00. 들어가며](pages/00-chapter.md)
 - [01. 구글 AI 생태계의 다섯 칸](pages/01-chapter.md)
 - [02. 모델과 도구를 고르는 기준](pages/02-chapter.md)
 - [03. AI 스튜디오 시작하기](pages/03-chapter.md)
