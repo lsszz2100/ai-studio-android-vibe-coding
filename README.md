@@ -49,6 +49,6 @@
 문의
 
 - 이메일: leemanrank@gmail.com
-- 오픈채팅: [문의 채팅방](https://open.kakao.com/o/s4OEqBai)
+- 오픈채팅: https://open.kakao.com/o/s4OEqBai
 
 AI_Innovation_Studio
