@@ -12,7 +12,7 @@
 
 대상 독자: 코드를 배울 시간 없이 첫 안드로이드 앱을 스토어에 올리고 싶은 사람.
 
-전자책(PDF·EPUB) 구매: [구매 페이지 열기](https://wikidocs.net/buy/ebook/22421), 6,000원
+전자책(PDF·EPUB) 구매: [위키독스](https://wikidocs.net/buy/ebook/22421) 6,000원 · [예스24](https://www.yes24.com/product/goods/203297514) · [교보문고](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013916286)
 
 ## 목차 미리보기
 
