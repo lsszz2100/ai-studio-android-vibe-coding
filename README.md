@@ -18,6 +18,8 @@ Screens and requirements were checked as of December 2026.
 
 **Ebook (PDF · EPUB):** [WikiDocs](https://wikidocs.net/buy/ebook/22421) ₩6,000 · [Yes24](https://www.yes24.com/product/goods/203297514) · [Kyobo](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013916286)
 
+**English audiobook — same build, read aloud:** [Gumroad](https://ranker41.gumroad.com/l/build-android-apps-by-talking) · [itch.io](https://aiinnovationstudio.itch.io/build-android-apps-by-talking) — USD 4.99 · 16 chapters, 1 h 53 min, plus a 35-page companion PDF (chapter summaries, prompt templates, checklist). The script was rewritten for listening, and the narration is my own voice cloned with AI — the product page says so.
+
 ## Table of contents preview
 
 - 03 — Using Google AI Studio — starting for free

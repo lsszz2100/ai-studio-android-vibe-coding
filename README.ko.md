@@ -16,6 +16,8 @@
 
 전자책(PDF·EPUB) 구매: [위키독스](https://wikidocs.net/buy/ebook/22421) 6,000원 · [예스24](https://www.yes24.com/product/goods/203297514) · [교보문고](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013916286)
 
+영어 오디오북(같은 내용을 듣도록 다시 쓴 16장·1시간 53분 + 요약 PDF 35쪽): [검로드](https://ranker41.gumroad.com/l/build-android-apps-by-talking) · [itch.io](https://aiinnovationstudio.itch.io/build-android-apps-by-talking) — 4.99달러. 낭독은 제 목소리를 복제한 AI 음성입니다.
+
 ## 목차 미리보기
 
 - 03 — 구글 AI 스튜디오 사용법 — 무료로 시작하기
